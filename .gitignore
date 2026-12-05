@@ -1,0 +1,56 @@
+STACK.md
+
+.vscode/
+
+# Variáveis de ambiente (o .env.example é versionado)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testes de frontend (Vitest e Playwright)
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Dados locais: Postgres (Docker), uploads e backups
+pgdata/
+postgres-data/
+apps/api/uploads/
+apps/api/media/
+*.dump
+*.sql.gz
+
+# Editor e sistema operacional
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
